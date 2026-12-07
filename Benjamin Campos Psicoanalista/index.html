@@ -891,6 +891,22 @@
       filter: grayscale(10%);
     }
 
+    .consultorio-grid .foto-entrada { margin: 12px 0 0; }
+    .consultorio-grid .foto-entrada img {
+      width: 100%;
+      max-width: 320px;
+      height: 200px;
+      object-fit: cover;
+      object-position: center 70%;
+      border-radius: var(--radius);
+      filter: none;
+    }
+    .consultorio-grid .foto-entrada figcaption {
+      margin-top: 6px;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
     .consultorio-grid .consultorio-info {
       margin-top: 0;
       flex-direction: column;
@@ -1333,7 +1349,7 @@
         <figure class="foto-consultorio reveal">
           <picture>
             <source srcset="imagenes/consultorio1.webp" type="image/webp">
-            <img src="imagenes/consultorio1.jpg" alt="Consultorio de psicoanálisis en el centro de Rosario" width="800" height="1000" loading="lazy" decoding="async">
+            <img src="imagenes/consultorio1.jpg" alt="Consultorio de psicoanálisis en Paraguay 727, Rosario" width="1280" height="960" loading="lazy" decoding="async">
           </picture>
           <figcaption>El consultorio, en Paraguay 727</figcaption>
         </figure>
@@ -1407,12 +1423,19 @@
       <div class="consultorio-grid">
         <picture class="reveal">
           <source srcset="imagenes/consultorio2.webp" type="image/webp">
-          <img src="imagenes/consultorio2.jpg" alt="Consultorio en Paraguay 727, Rosario" width="800" height="1000" loading="lazy" decoding="async">
+          <img src="imagenes/consultorio2.jpg" alt="Interior del consultorio en Paraguay 727, Rosario" width="960" height="1280" loading="lazy" decoding="async">
         </picture>
         <div class="consultorio-info">
           <div class="info-item">
             <div class="info-label">Dirección</div>
             <p>Paraguay 727, piso 4, Rosario, Santa Fe</p>
+            <figure class="foto-entrada">
+              <picture>
+                <source srcset="imagenes/consultorio-entrada.webp" type="image/webp">
+                <img src="imagenes/consultorio-entrada.jpg" alt="Entrada del edificio en Paraguay 727, Rosario" width="960" height="1280" loading="lazy" decoding="async">
+              </picture>
+              <figcaption>La entrada del edificio</figcaption>
+            </figure>
           </div>
           <div class="info-item">
             <div class="info-label">Horarios</div>
